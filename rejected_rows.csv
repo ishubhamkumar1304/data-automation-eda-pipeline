@@ -1,0 +1,5 @@
+order_id,date,region,product,quantity,unit_price,reason
+O009,2026-11-08,north,monitor,1,8500,duplicate order ID
+O011,invalid,east,mouse,2,500,missing or invalid field
+O012,2026-11-10,east,mouse,-2,500,missing or invalid field
+O013,2026-11-10,,monitor,1,8500,missing or invalid field

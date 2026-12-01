@@ -1,0 +1,15 @@
+order_id,date,region,product,quantity,unit_price
+O001,2026-09-01,north,keyboard,2,1000
+O002,2026-09-02,south,mouse,3,500
+O003,2026-09-03,east,monitor,1,8500
+O004,2026-10-01,west,keyboard,2,1100
+O005,2026-10-05,north,mouse,4,500
+O006,2026-10-12,south,monitor,2,8000
+O007,2026-11-03,east,keyboard,3,1000
+O008,2026-11-06,west,mouse,5,450
+O009,2026-11-08,north,monitor,1,8500
+O010,2026-11-09,south,keyboard,1,1100
+O009,2026-11-08,north,monitor,1,8500
+O011,invalid,east,mouse,2,500
+O012,2026-11-10,east,mouse,-2,500
+O013,2026-11-10,,monitor,1,8500
